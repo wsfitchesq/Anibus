@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-01-14T10:37:26.457667",
+  "total_files": 6,
+  "files": [
+    {
+      "file": "Case Data 20998.xlsx",
+      "csv": "Case Data 20998_auto.csv",
+      "plaintiff": "Luong Ho Ngo",
+      "defendants": 1
+    },
+    {
+      "file": "Case Data 21077.xlsx",
+      "csv": "Case Data 21077_auto.csv",
+      "plaintiff": "MAG Estate Property, LLC",
+      "defendants": 1
+    },
+    {
+      "file": "Case Data 21242.xlsx",
+      "csv": "Case Data 21242_auto.csv",
+      "plaintiff": "Frank Pulciano",
+      "defendants": 1
+    },
+    {
+      "file": "Case Data 21251.xlsx",
+      "csv": "Case Data 21251_auto.csv",
+      "plaintiff": "",
+      "defendants": 0
+    },
+    {
+      "file": "Case Data 21294.xlsx",
+      "csv": "Case Data 21294_auto.csv",
+      "plaintiff": "MNY, LLC; AE-DET, LLC; COCDG ,LLC",
+      "defendants": 1
+    },
+    {
+      "file": "Case Data.xlsx",
+      "csv": "Case Data_auto.csv",
+      "plaintiff": "",
+      "defendants": 0
+    }
+  ]
+}

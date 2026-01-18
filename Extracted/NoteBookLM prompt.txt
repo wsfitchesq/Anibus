@@ -1,0 +1,9 @@
+ INSTRUCTIONS FOR READING ATTACHED FILES:
+
+  Before extracting anything, read these 3 .md files that contain our complete specifications:
+
+  1. "Discovery Master Layout File.md" - Contains all field definitions and Excel targets
+  2. "Discovery_Automate_Outline.md" - Contains the complete workflow requirements
+  3. "Notebooklm Discovery Extraction.md" - Contains your exact output format instructions
+
+  READ these files first, then extract all fields using the EXACT format specified.
